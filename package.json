@@ -1,0 +1,49 @@
+{
+  "name": "myassets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MyAssets: a personal 3D asset showcase with search, 3D preview, texture packages and private analytics.",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build:client": "node scripts/build-client.mjs",
+    "build:server": "node scripts/build-server.mjs",
+    "build": "npm run build:client && npm run build:server",
+    "dev": "npm run build:client && node src/server/index.ts",
+    "start": "node dist/server.js",
+    "worker": "node src/worker/index.ts",
+    "import": "node src/cli/import.ts",
+    "thumbnails": "node src/cli/thumbnails.ts",
+    "check:previews": "node src/cli/check-previews.ts",
+    "convert": "node src/cli/convert.ts",
+    "repackage": "node src/cli/repackage.ts",
+    "fixtures": "node tests/fixtures/make-fixtures.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test:unit": "node --test --test-concurrency=1 tests/unit/",
+    "test:e2e": "playwright test",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "express": "^5.1.0",
+    "yauzl": "^3.2.0",
+    "yazl": "^3.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@playwright/test": "^1.50.0",
+    "@types/busboy": "^1.5.4",
+    "@types/express": "^5.0.0",
+    "@types/node": "^24.0.0",
+    "@types/three": "^0.172.0",
+    "@types/yauzl": "^2.10.3",
+    "@types/yazl": "^2.4.5",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.20.0",
+    "globals": "^16.0.0",
+    "three": "^0.172.0",
+    "typescript": "^5.8.0",
+    "typescript-eslint": "^8.24.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+public/js/
+public/draco/
+data/
+test-results/
+playwright-report/
+tests/.tmp/
+.tools/
+*.log
+.env
