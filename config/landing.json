@@ -1,0 +1,12 @@
+{
+  "comment": "Specimens shown on the landing page, in order. Assets that are missing or not visible are skipped. 'pathogen' is the causal organism (scientific name), 'host' the crop species.",
+  "specimens": [
+    { "slug": "corn-common-rust", "pathogen": "Puccinia sorghi", "host": "Zea mays" },
+    { "slug": "tomato-late-blight", "pathogen": "Phytophthora infestans", "host": "Solanum lycopersicum" },
+    { "slug": "apple-apple-scab", "pathogen": "Venturia inaequalis", "host": "Malus domestica" },
+    { "slug": "grape-black-rot", "pathogen": "Guignardia bidwellii", "host": "Vitis vinifera" },
+    { "slug": "potato-early-blight", "pathogen": "Alternaria solani", "host": "Solanum tuberosum" },
+    { "slug": "rice-leaf-blast", "pathogen": "Magnaporthe oryzae", "host": "Oryza sativa" }
+  ],
+  "crops": ["Apple", "Bell Pepper", "Blueberry", "Cherry", "Chilli", "Corn", "Cotton", "Grape", "Mango", "Orange", "Peach", "Potato", "Rice", "Soybean", "Squash", "Strawberry", "Sugarcane", "Tomato", "Wheat"]
+}

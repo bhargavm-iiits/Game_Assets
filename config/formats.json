@@ -1,0 +1,12 @@
+{
+  "default": "glb",
+  "offered": ["glb", "obj", "fbx"],
+  "formats": [
+    { "id": "glb",  "label": "GLB",  "extensions": [".glb"],  "mime": "model/gltf-binary", "previewable": true,  "textures": "embedded", "note": "Binary glTF. Textures are embedded in the file; the original maps are also included as separate images." },
+    { "id": "gltf", "label": "glTF", "extensions": [".gltf"], "mime": "model/gltf+json",   "previewable": true,  "textures": "external", "note": "JSON glTF with its .bin buffers and texture files at their referenced relative paths." },
+    { "id": "fbx",  "label": "FBX",  "extensions": [".fbx"],  "mime": "application/octet-stream", "previewable": true, "textures": "external", "note": "Autodesk FBX with the texture maps it references (in textures/)." },
+    { "id": "obj",  "label": "OBJ",  "extensions": [".obj"],  "mime": "model/obj",         "previewable": true,  "textures": "external", "note": "Wavefront OBJ with its MTL file and the maps it references." },
+    { "id": "usdz", "label": "USDZ", "extensions": [".usdz"], "mime": "model/vnd.usdz+zip", "previewable": false, "textures": "embedded", "note": "USDZ archive. Textures are packed inside the archive." },
+    { "id": "stl",  "label": "STL",  "extensions": [".stl"],  "mime": "model/stl",         "previewable": true,  "textures": "none", "note": "STL contains geometry only. Textures and materials are not part of the format and are not included in this package." }
+  ]
+}

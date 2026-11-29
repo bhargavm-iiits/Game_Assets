@@ -1,0 +1,625 @@
+{
+  "comment": "Owner-recorded redistribution rights. An asset is publicly downloadable ONLY when listed here with redistributable=true. Embedded file metadata (e.g. Sketchfab CC-BY credits) is shown as credits but is never treated as clearance on its own. Key: '<collectionId>:<model path relative to the root, without extension>'. Recorded 2026-11-29 on the owner's instruction: Sketchfab CC-BY-4.0 models keep their author credit; all other models are the owner's own work.",
+  "assets": {
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/BunsenBurner/BunsenBurner": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/Carton/Carton": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/ClayPot/ClayPot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/CompostBag/CompostBag": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/HoseReel/HoseReel": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/JerryCanBlue/JerryCanBlue": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/JerryCanRed/JerryCanRed": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/Microscope/Microscope": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/SackFlat/SackFlat": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/SampleCrate/SampleCrate": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/SeedingTray/SeedingTray": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/SorrelSeedlings/SorrelSeedlings": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/Lab/SteelShelves/SteelShelves": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/NPK/fertilizer/model/Fertiizer": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/NPK/grain-scoop/model/Scoop": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/NPK/sack/model/compost_bag_02_1k": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/gardening_tools": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "TeenWolf (https://sketchfab.com/Teen-Wolf) (source: https://sketchfab.com/3d-models/gardening-tools-eacf394c1cbf496ca2c77373504ffaac)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/pruning_shears": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "Charlotte_Eisfeld (https://sketchfab.com/Charlotte_Eisfeld) (source: https://sketchfab.com/3d-models/pruning-shears-09ee949f846a4aa2a63fb3468cd97b8a)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/spray-bottle/model/SprayBottle_Quest": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Lab_Treatment_Assets/work_gloves": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "jintrim3 (https://sketchfab.com/jintrim3) (source: https://sketchfab.com/3d-models/work-gloves-991e775b6b5b4fdab682af56d08bb119)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Assets_Lab/greenhouse-park-fbx-free/source/Greenhouse": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Blue_Berry_Plant/Blueberry_Plant": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Chilli_Plant/Chilli_Anthracnose": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Chilli_Plant/Chilli_Cercospora": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Chilli_Plant/Chilli_Leaf_Curl": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Cotton_Plant/Cotton_Bacterial_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Cotton_Plant/Cotton_Fusarium_Wilt": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Cotton_Plant/Cotton_Leaf_Curl_Virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/Mango_Anthracnose": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/Mango_Bacterial_Canker": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/Mango_Die_Back": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/Mango_Gall_Midge": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/mango/source/Mango_FBX": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Mango_Tree/mango_low": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "Francesco Coldesina (https://sketchfab.com/topfrank2013) (source: https://sketchfab.com/3d-models/mango-low-6017630990da4e57a7e4d016cdfb0427)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Orange_tree/Orange_Citrus_Greening": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Orange_tree/orange/source/ORANGES": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Rice_plant/Rice_Bacterial_Leaf_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Rice_plant/Rice_Brown_Spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Rice_plant/Rice_Leaf_Blast": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Rice_plant/Rice_Sheath_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Rice_plant/Rice_Tungro": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Bacterial_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Cercospora_Leaf_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Downy_Mildew": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Frogeye_Leaf_Spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Mosaic_Virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Septoria_Brown_Spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Sudden_Death_Syndrome": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/Soybean_Target_Spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/green_bunnch/Meshy_AI_Soybean_Pod_Bunch_20261112_image-to-3d-texture_fbx/Meshy_AI_Soybean_Pod_Bunch_20261112_image-to-3d-texture": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Soyabean_Plant/single/Meshy_AI_Single_Soybean_Pod_20261112_image-to-3d-texture_fbx/Meshy_AI_Single_Soybean_Pod_20261112_image-to-3d-texture": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Squash_plant/Squash_Powdery_Mildew": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Squash_plant/squash_scan": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "aaronber (https://sketchfab.com/jetpackpenguin) (source: https://sketchfab.com/3d-models/squash-scan-cd7b13a1aa494c448bd301e47a02f327)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Sugarcane_Plant/Sugarcane_Mosaic": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Sugarcane_Plant/Sugarcane_Red_Rot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Sugarcane_Plant/Sugarcane_Rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Sugarcane_Plant/Sugarcane_Yellow_Leaf": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Wheat_plant/Wheat_Blast": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Wheat_plant/Wheat_Leaf_Blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/Wheat_plant/Wheat_Rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Assets/Plant_Asstes/maize_corn_plant": {
+      "license": "CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)",
+      "credits": "gilles.schaeck (https://sketchfab.com/gilles.schaeck) (source: https://sketchfab.com/3d-models/maize-corn-plant-5fd3b104d8104519b061469c365d4974)",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/3d/fern_02/fern_02": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/3d/planter_pot_clay/planter_pot_clay": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/3d/potted_plant_02/potted_plant_02": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/3d/single-stem-plant": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/apple_apple_scab": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/apple_black_rot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/apple_cedar_apple_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/bell_pepper_bacterial_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/blueberry_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/cherry_powdery_mildew": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/chilli_anthracnose": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/chilli_cercospora_leaf_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/chilli_leaf_curl": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/corn_common_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/corn_gray_leaf_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/corn_northern_leaf_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/cotton_bacterial_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/cotton_fusarium_wilt": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/cotton_leaf_curl_virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/grape_black_rot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/grape_esca": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/grape_leaf_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/mango_anthracnose": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/mango_bacterial_canker": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/mango_die_back": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/mango_gall_midge": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/orange_huanglongbing": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/peach_bacterial_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/potato_early_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/potato_late_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/rice_bacterial_leaf_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/rice_brown_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/rice_leaf_blast": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/rice_sheath_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/rice_tungro": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_bacterial_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_cercospora_leaf_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_downy_mildew": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_frogeye_leaf_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_mosaic_virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_septoria_brown_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_soybean_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_sudden_death_syndrome": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/soybean_target_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/squash_powdery_mildew": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/strawberry_leaf_scorch": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/sugarcane_mosaic": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/sugarcane_red_rot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/sugarcane_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/sugarcane_yellow_leaf": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_bacterial_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_early_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_late_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_leaf_mold": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_mosaic_virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_septoria_leaf_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_spider_mites": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_target_spot": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/tomato_yellow_leaf_curl_virus": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/wheat_blast": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/wheat_leaf_blight": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    },
+    "vr-plant-treatment:Backend/frontend/public/leaves/wheat_rust": {
+      "license": "Owner's own work. Free download permitted by the owner.",
+      "credits": "MyAssets owner",
+      "redistributable": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "comment": "Optional per-asset metadata keyed by '<collectionId>:<model path relative to the root, without extension>'. Overrides derived titles. Data only.",
+  "assets": {
+    "vr-plant-treatment:Assets/Plant_Asstes/maize_corn_plant": {
+      "title": "Maize plant",
+      "description": "A 3D crop model for virtual plant treatment.",
+      "aliases": ["corn"],
+      "tags": ["crop", "cereal"]
+    }
+  }
+}

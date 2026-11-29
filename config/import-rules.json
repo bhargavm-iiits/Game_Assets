@@ -1,0 +1,14 @@
+{
+  "comment": "Rules applied while scanning source roots. Prefixes are relative to a root and use forward slashes.",
+  "ignoreDirectories": ["Library", "PackageCache", "Packages", "node_modules", "TextMesh Pro", "XR", "XRI", "Samples", "Settings", "_Recovery", "Temp", "Logs", ".git", ".cache", "cache", "__MACOSX"],
+  "excludePrefixes": [
+    { "prefix": "Assets/_Project/", "reason": "Unity project working copies (FBX re-exports of models catalogued elsewhere). Excluded by default rule; remove the rule to import them." },
+    { "prefix": "Assets/Leaf_Assets/", "reason": "Raw Meshy source FBX files with generated names. Excluded by default rule; the web-ready leaf GLBs are imported instead. Remove the rule to import them." }
+  ],
+  "unsupportedExtensions": [".blend", ".max", ".ma", ".mb", ".c4d", ".3ds", ".dae", ".skp", ".abc"],
+  "maxPreviewBytes": 160000000,
+  "titleSuffixes": [
+    { "prefix": "Assets/Plant_Asstes/", "suffix": "Plant", "unlessContains": ["plant", "tree", "scan", "oranges", "pod", "bunch", "greenhouse", "low"] }
+  ],
+  "noiseFolders": ["assets", "model", "models", "source", "sources", "public", "frontend", "backend", "scenes", "fbx", "textures", "3d", "plant asstes", "lab treatment assets", "src", "art"]
+}
